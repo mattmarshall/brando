@@ -11,7 +11,7 @@ result is complete and dependency-free: `brand_package` can encode a manifest
 against brando.v1 with no `--proto_path` plumbing and no access to the .proto
 sources in the consuming build.
 
-Copied from meridian-k8s/tools/proto/defs.bzl, which savvifi-graph, governor and
+Copied from meridian-k8s/tools/proto/defs.bzl, which gnomon-sh/graph, governor and
 jortz each also carry. Five copies of one 50-line rule is its own small argument
 for a shared module, but that is not this change's fight.
 """

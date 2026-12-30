@@ -11,7 +11,7 @@ sets, which drifted and cost us the 0.1.1 repeated-field bug.
 The obvious fix — decode the binpb with the protobuf runtime — was tried and
 REVERTED, because it broke the contract that matters most about this tool: the
 converter runs in the CONSUMER's build, and a brand repo need not have
-`rules_python` at all. savault/brand and savvifi/graph/brand have no pip hub
+`rules_python` at all. savault/brand and gnomon-sh/graph/brand have no pip hub
 whatsoever, and brando's `python.toolchain(is_default = True)` is root-module-only,
 so a wheel dependency here fails their analysis outright with
 `No matching wheel for current configuration's Python version`. The predecessor

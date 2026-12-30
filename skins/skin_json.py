@@ -3,7 +3,7 @@
 
 Stdlib-only is a hard requirement, not a preference. This tool runs inside the
 CONSUMER's build — every brand repo that calls `brand_skin` — and a brand repo
-need not have `rules_python` at all: savault/brand and savvifi/graph/brand have no
+need not have `rules_python` at all: savault/brand and gnomon-sh/graph/brand have no
 pip hub whatsoever. brando's own `python.toolchain(is_default = True)` is
 root-module-only, so any wheel dependency here fails those repos at analysis with
 `No matching wheel for current configuration's Python version`. That was measured,

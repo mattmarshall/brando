@@ -87,7 +87,7 @@ use_repo(brand, "%(brand)s")
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--package", required=True, help="the .brando to publish")
-    ap.add_argument("--base_url", required=True, help="e.g. https://static.aion.savvifi.dev")
+    ap.add_argument("--base_url", required=True, help="e.g. https://static.example.com")
     ap.add_argument("--prefix", default="brando")
     ap.add_argument("--brand", default="", help="defaults to the package filename stem")
     ap.add_argument("--version", default="")

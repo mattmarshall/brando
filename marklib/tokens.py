@@ -8,8 +8,8 @@ written three times in the fleet, by three people, with three fallback tables:
     meridian-mui-kit/src/theme.ts      (to MUI)        -> a FALLBACK block
     brando mdbook/templates/custom.css.tmpl            -> --fv-* (hardcoded)
 
-Three copies of one mapping is how `savvi-skin.ts` came to still ship MUI's
-`#1976d2` long after `skins/savvi.textpb` replaced it with the real brandbook
+Three copies of one mapping is how `app-skin.ts` came to still ship MUI's
+`#1976d2` long after `skins/app.textpb` replaced it with the real brandbook
 `#00ADEF`: the theme moved and the copies did not. A projection with no single
 owner is a palette with no single source.
 

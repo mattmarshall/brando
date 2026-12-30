@@ -10,8 +10,8 @@
 
 **brando** is a publishable Bazel module that holds the reusable brand machinery, so each
 brand repo supplies only its own Spec / tokens / content and shares one hermetic pipeline.
-Consumed by `savvifi/aion//brand`, `fastverk/brand`, `tomato-bazel/brand`,
-`meridian-ux/brand` and `savvifi/graph//brand`.
+Consumed by `gnomon-sh/brand`, `fastverk/brand`, `tomato-bazel/brand`,
+`meridian-ux/brand` and `gnomon-sh/graph//brand`.
 
 **[The brand catalog](https://mattmarshall.github.io/brando/)** — every brand brando builds, rendered from the same `<brand>.json` each `brand_skin` emits,
 with its contrast report. One self-contained page; no external requests.

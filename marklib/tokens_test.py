@@ -1,7 +1,7 @@
 """Gate on the Theme -> CSS custom-property projection.
 
 Three codebases implement this mapping today, each with its own fallback table,
-which is how a stale palette survived in `savvi-skin.ts` after the skin moved on.
+which is how a stale palette survived in `app-skin.ts` after the skin moved on.
 The cases below pin what the single owner promises, so the other three can be
 deleted against a contract rather than against a reading of the code.
 """
